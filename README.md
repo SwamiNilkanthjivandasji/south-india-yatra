@@ -23,7 +23,8 @@ Firebase config browser સુધી પહોંચે છે, એ સામા
 - નામ, ગામ, દેશ અને WhatsAppથી search
 - Paid/Unpaid, Country અને India Gaam પ્રમાણે filter
 - નવી/જૂની entry, નામ અને ઉંમર પ્રમાણે sorting
-- કુલ, Paid, Unpaid અને filterમાં દેખાતી entriesની સંખ્યા
+- Main screenની ઉપર કુલ, Paid, Unpaid અને filterમાં દેખાતી entriesનો live summary; summary card પર click કરવાથી તે પ્રમાણે list filter થાય છે
+- ભરાયેલી Entriesમાં ઉપર professional filter bar અને નીચે entries list
 - Entryની બધી વિગતો, ફોટો અને passport copy જોવી/download કરવી
 - Entry edit/update કરવી; ફોટો અથવા passport copy બદલવી હોય તો જ નવી પસંદ કરવી
 - યાદીમાંથી સીધું Paid/Unpaid બદલવું
