@@ -33,9 +33,13 @@ Vercelની link મળ્યા પછી તેનું domain Firebaseમ�
 ## શું છે?
 
 - પહેલી વખત login, પછી એ જ browserમાં login યાદ રહે છે
-- જેટલી entries ઉમેરવી હોય તેટલી
-- દરેક વિગત ફરજિયાત: નામ, WhatsApp, India Gaam, સરનામું, દેશ, DOB, ઉંમર, વજન, Paid/Unpaid, બે emergency contacts, ફોટો અને passport copy
-- ID કાર્ડ preview અને સેવ થયેલી entriesની યાદી
+- Login કર્યા પછી userની ID/email screen પર દેખાતી નથી
+- એક સમયે એક વ્યક્તિનું જ registration form
+- Entry save થયા પછી બીજી વ્યક્તિ માટે ખાલી form આપોઆપ આવે છે
+- WhatsApp number માટે country code select કરવાનો વિકલ્પ
+- Date of Birth પરથી Age આપોઆપ આવે છે, manually લખવાની જરૂર નથી
+- દરેક વિગત ફરજિયાત: નામ, WhatsApp, India Gaam, સરનામું, દેશ, DOB, Age, વજન, Paid/Unpaid, બે emergency contacts, ફોટો અને passport copy
+- Mobile અને tablet friendly responsive UI
 - બધો ડેટા, ફોટો અને passport copy ફ્રી Cloud Firestoreમાં સેવ થાય છે
 - Firebase Storage અને billingની જરૂર નથી
 
