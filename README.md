@@ -13,6 +13,7 @@ Firebase config browser સુધી પહોંચે છે, એ સામા
 ## શું છે?
 
 - પહેલી વખત login, પછી એ જ browserમાં login યાદ રહે છે
+- ધીમું internet હોય અને loading અટકે તો refresh કરવાનો વિકલ્પ દેખાય છે
 - Login કર્યા પછી userની ID/email screen પર દેખાતી નથી
 - એક સમયે એક વ્યક્તિનું registration form
 - Entry save થયા પછી બીજી વ્યક્તિ માટે ખાલી form આપોઆપ આવે છે
