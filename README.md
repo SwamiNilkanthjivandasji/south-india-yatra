@@ -1,24 +1,75 @@
 # Shree Narnarayan Dev South India Yatra — Aug 2027 Registration
 
-GitHub Pages પર મૂકી શકાય એવું એક જ ફાઇલનું (`index.html`) રજિસ્ટ્રેશન ફોર્મ.
+GitHub Pages પર ચાલતું રજિસ્ટ્રેશન ફોર્મ, Firebase backend સાથે.
 
 Repository: https://github.com/SwamiNilkanthjivandasji/south-india-yatra.git
 
+## ડેટા ક્યાં સેવ થાય છે?
+
+- નામ, WhatsApp, ગામ, સરનામું, દેશ, ઉંમર, DOB, emergency contacts, Paid/Unpaid અને વજન: **Cloud Firestore**ના `registrations` collectionમાં
+- પરપોર્ટ સાઇઝ ફોટો અને passport copy: compressed કરીને એ જ Firestore documentમાં `photoData` અને `passportData` તરીકે
+- Firebase Storage વાપરવામાં આવતું નથી, એટલે ફ્રી Spark planમાં billing વગર ચાલી શકે છે. Firestoreના એક documentની મર્યાદાને કારણે passportનો ફોટો આપોઆપ નાનો થાય છે અને PDF 600 KBથી નાની હોવી જોઈએ.
+- કઈ entry કયા userએ ઉમેરી: Firestore documentમાં `addedBy` અને `addedByUid`
+- Authorized user જેટલી entries ઉમેરવી હોય તેટલી ઉમેરી શકે છે. એક વખતમાં અનેક વ્યક્તિઓ પણ ઉમેરી શકાય છે, અને સેવ કર્યા પછી ફરી નવી entries ઉમેરી શકાય છે.
+- સેવ થયેલી entries ફોર્મની નીચે યાદીમાં દેખાય છે અને શોધી શકાય છે.
+
 ## કોણ એન્ટ્રી ઉમેરી શકે?
 
-ફક્ત નીચેના 5 authorized users login કરીને એન્ટ્રી ઉમેરી શકે છે.
+ફક્ત Firebase Authenticationમાં બનાવેલા અને Firestoreના `authorizedUsers` collectionમાં ઉમેરેલા 5 users.
 
-| Username | નામ | Default Access Code |
-|---|---|---|
-| sevak1 | Sevak 1 | Yatra2027@1 |
-| sevak2 | Sevak 2 | Yatra2027@2 |
-| sevak3 | Sevak 3 | Yatra2027@3 |
-| sevak4 | Sevak 4 | Yatra2027@4 |
-| sevak5 | Sevak 5 | Yatra2027@5 |
+ફક્ત login હોવું પૂરતું નથી: security rules દરેક userનો UID `authorizedUsers`માં છે કે નહીં એ પણ ચેક કરે છે. એટલે બીજું કોઈ account બની જાય તો પણ તે entries જોઈ કે ઉમેરી શકશે નહીં.
 
-**મહત્વનું:** લિંક બીજાને આપતા પહેલા `index.html` માં `CONFIG.authorizedUsers` માં દરેકનું સાચું નામ અને નવો access code મૂકી દો. કયો યુઝર એન્ટ્રી ઉમેરે છે એ CSV / JSON / WhatsApp સંદેશમાં `Added By` તરીકે દેખાશે.
+## Firebase setup — એક વખત કરવાનું
 
-> નોંધ: GitHub Pages એ static પેજ છે, એટલે આ login એક સામાન્ય દરવાજો છે — કોડ જોનાર વ્યક્તિ તેને પાર કરી શકે છે. સાચી સુરક્ષા જોઈતી હોય તો ડેટા Google Apps Script / Firebase જેવા backend પર મોકલી ત્યાં username અને code ચેક કરાવવો પડે. એ ગોઠવણ માટે `submitEndpoint` વપરાય છે.
+### 1. Firebase project અને Web app
+
+1. https://console.firebase.google.com પર નવું project બનાવો.
+2. Projectમાં **Web app** (`</>`) ઉમેરો.
+3. ત્યાં મળેલું `firebaseConfig` કૉપી કરીને આ repoની `firebase-config.js` ફાઇલમાં મૂકો.
+
+`firebase-config.js`માં config જાહેર હોય છે, એ સામાન્ય છે. ડેટાની સુરક્ષા નીચેના Authentication અને security rulesથી થાય છે. કોઈનો password અથવા private key ક્યારેય repoમાં મૂકશો નહીં.
+
+### 2. Authentication — 5 users બનાવો
+
+1. Firebase Consoleમાં **Authentication → Sign-in method** ખોલો.
+2. **Email/Password** enable કરો.
+3. **Authentication → Users → Add user**થી 5 usersના email અને password બનાવો.
+4. દરેક userનો **User UID** નોંધી લો.
+
+### 3. Firestore database અને authorized users
+
+1. **Firestore Database → Create database** કરો.
+2. `authorizedUsers` નામનું collection બનાવો.
+3. દરેક user માટે એક document બનાવો:
+   - **Document ID:** તે userનો UID
+   - Fields: `email` (string), `name` (string), `active` (boolean, `true`)
+4. **Firestore → Rules**માં આ repoની `firestore.rules` ફાઇલનો આખો કોડ paste કરી **Publish** કરો.
+
+`registrations` collection પહેલી entry સેવ થતાં આપોઆપ બની જશે.
+
+### 4. Firebase Storage ચાલુ કરવાની જરૂર નથી
+
+ફ્રી રાખવા માટે Storage વાપરવામાં આવતું નથી. ફોટો અને passport copy compressed કરીને Firestoreમાં જ સેવ થાય છે, એટલે Blaze plan કે billing cardની જરૂર નથી.
+
+### 5. GitHub Pages domainને મંજૂરી આપો
+
+1. **Authentication → Settings → Authorized domains** ખોલો.
+2. **Add domain**માં `swaminilkanthjivandasji.github.io` ઉમેરો.
+
+### 6. GitHub પર push અને Pages
+
+આ ફાઇલો repoમાં push કરો:
+
+- `index.html`
+- `firebase-config.js`
+- `firestore.rules`
+- `README.md`
+
+પછી GitHub repoમાં **Settings → Pages → Deploy from a branch → main → / (root) → Save** કરો.
+
+Online link: `https://swaminilkanthjivandasji.github.io/south-india-yatra/`
+
+આ link અને દરેક userનું પોતાનું email/password ફક્ત તે 5 usersને જ આપો.
 
 ## દરેક વ્યક્તિ માટે ફીલ્ડ
 
@@ -31,38 +82,22 @@ Repository: https://github.com/SwamiNilkanthjivandasji/south-india-yatra.git
 - Date of Birth
 - Emergency Contact 1: Full Name + Phone No
 - Emergency Contact 2: Full Name + Phone No
-- Passport Copy attach (ફોટો / PDF, વધુમાં વધુ 5 MB)
+- Passport Copy attach (ફોટો આપોઆપ compressed થાય છે; PDF વધુમાં વધુ 600 KB)
 - Paid / Unpaid
 - વજન (કિલો)
 - પરપોર્ટ સાઇઝ ફોટો અને ID નંબર (ID કાર્ડ માટે)
 
-## ફંક્શન
+## બીજા ફંક્શન
 
-- 5 authorized users માટે login / logout
-- એક ફોર્મમાં 1 થી 5 વ્યક્તિ ઉમેરી / કાઢી શકાય
-- ID કાર્ડ live પ્રિવ્યૂ + પ્રિન્ટ / PDF (Paid/Unpaid badge સાથે)
+- ID કાર્ડ live પ્રિવ્યૂ + પ્રિન્ટ / PDF
 - Validation: નામ, WhatsApp, સરનામું, DOB, ઉંમર, વજન, બંને emergency contacts, ફોટો, passport copy
-- ડ્રાફ્ટ બ્રાઉઝરમાં આપોઆપ સેવ (passport copy સિવાય — તે ફરી attach કરવી પડે)
-- WhatsApp પર વિગત મોકલવી, CSV ડાઉનલોડ (Excel), JSON ડાઉનલોડ (ફોટા + passport copy સાથે)
+- Browserમાં draft આપોઆપ સેવ (passport copy સિવાય — તે ફરી attach કરવી પડે)
+- Firebaseમાં સેવ થયેલી entriesની live યાદી અને search
+- WhatsApp પર વિગત મોકલવી, CSV ડાઉનલોડ (Excel), JSON ડાઉનલોડ
 - મોબાઇલ અને કમ્પ્યુટર બંને પર ચાલે એવી ડિઝાઇન
 
-## GitHub Pages પર મૂકવાના સ્ટેપ્સ
+## ધ્યાન રાખવા જેવું
 
-1. આ ફોલ્ડરમાંથી `index.html` અને `README.md` repository માં push કરો.
-2. Repository માં **Settings → Pages** ખોલો.
-3. **Source: Deploy from a branch**, Branch: `main`, Folder: `/ (root)` પસંદ કરી Save કરો.
-4. લિંક તૈયાર થશે: `https://swaminilkanthjivandasji.github.io/south-india-yatra/`
-5. આ લિંક ફક્ત 5 authorized users ને તેમના username અને access code સાથે આપો.
-
-## ડેટા ઓનલાઇન સેવ કરવા માટે
-
-GitHub Pages ડેટા સેવ કરતું નથી. બેમાંથી એક રીત વાપરો:
-
-1. **WhatsApp / ડાઉનલોડ:** એન્ટ્રી ઉમેરનાર WhatsApp બટનથી વિગત મોકલે, અથવા CSV/JSON ડાઉનલોડ કરી મોકલે. Passport copy JSON માં જાય છે, WhatsApp/CSV માં ફક્ત ફાઇલનું નામ જાય છે.
-2. **Google Sheet:** Apps Script Web App બનાવી તેનું URL `index.html` માં મૂકો:
-
-```js
-const CONFIG = { submitEndpoint: 'અહીં-તમારું-URL', ... };
-```
-
-પછી "ફોર્મ સબમિટ કરો" દબાવતા બધી વિગત, ફોટો અને passport copy backend પર જશે.
+- Passport copy સંવેદનશીલ દસ્તાવેજ છે. ફક્ત જરૂરી 5 usersને જ access આપો.
+- કોઈ userનો access બંધ કરવો હોય તો Firestoreના `authorizedUsers`માંથી તેનો UID document કાઢી નાખો અને Authenticationમાં તે userને disable/delete કરો.
+- Entries કાઢી નાખવાની છૂટ rulesમાં બંધ રાખી છે, જેથી ભૂલથી ડેટા delete ન થાય. જરૂર પડે તો Firebase Consoleથી સંચાલક કાઢી શકે છે.
