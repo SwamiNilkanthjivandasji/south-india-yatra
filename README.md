@@ -32,6 +32,8 @@ Firebase config browser સુધી પહોંચે છે, એ સામા
 - Entryની બધી વિગતો, ફોટો અને passport copy જોવી/download કરવી
 - Entry edit/update કરવી; ફોટો અથવા passport copy બદલવી હોય તો જ નવી પસંદ કરવી
 - યાદીમાંથી સીધું Paid/Unpaid બદલવું
+- Entry delete કરવી; delete કરતા પહેલા નામ સાથે confirmation આવે છે
+- Websiteને app તરીકે install કરવી; ઉપર **Install** બટન દેખાય ત્યારે તે દબાવવું. iPhone/iPad પર Safariમાં **Share → Add to Home Screen** કરવું
 - Filter થયેલી યાદી CSV download અને print કરવી
 - Mobile અને tablet friendly responsive UI
 - બધો ડેટા, ફોટો અને passport copy ફ્રી Cloud Firestoreમાં સેવ થાય છે
@@ -51,6 +53,6 @@ Firebase config browser સુધી પહોંચે છે, એ સામા
 3. `firestore.rules`નો કોડ Firestore Rulesમાં paste કરી Publish કરો.
 4. Vercelનું domain Authenticationના Authorized domainsમાં ઉમેરો.
 
-હાલના Firestore rules authorized usersને entries વાંચવા, ઉમેરવા અને update કરવાની છૂટ આપે છે, એટલે યાદી અને edit માટે નવા rulesની જરૂર નથી. Entries delete કરવાની છૂટ સલામતી માટે બંધ રાખી છે.
+Firestore rules authorized usersને entries વાંચવા, ઉમેરવા, update અને delete કરવાની છૂટ આપે છે. Delete ચાલુ કરવા માટે `firestore.rules`નો નવો code Firebase Consoleમાં **Firestore Database → Rules**માં paste કરીને **Publish** કરવો જરૂરી છે.
 
 Passportનો ફોટો આપોઆપ compressed થાય છે. PDF હોય તો 600 KBથી નાની હોવી જોઈએ.

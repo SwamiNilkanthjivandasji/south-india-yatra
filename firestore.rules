@@ -14,10 +14,10 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // ફક્ત authorizedUsersમાં ઉમેરેલા 5 users જ entries જોઈ અને ઉમેરી શકે છે.
+    // ફક્ત authorizedUsersમાં ઉમેરેલા users જ entries જોઈ, ઉમેરી,
+    // edit અને delete કરી શકે છે.
     match /registrations/{registrationId} {
-      allow read, create, update: if isAuthorized();
-      allow delete: if false;
+      allow read, create, update, delete: if isAuthorized();
     }
 
     match /{document=**} {
