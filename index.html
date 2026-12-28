@@ -9,55 +9,40 @@
 :root{--cream:#f7f0e1;--cream-2:#fbf6ea;--paper:#fffaf0;--sepia:#6b4f35;--sepia-dark:#3e2f23;--gold:#b98a44;--ink:#33291f;--muted:#7d6f5f;--line:#e2d3b8;--line-soft:#eadfc8;--danger:#a33b2e;--radius:18px;--shadow:0 18px 42px rgba(62,47,35,.12)}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;color:var(--ink);line-height:1.55;font-family:'Noto Sans Gujarati','Hind Vadodara',system-ui,-apple-system,'Segoe UI',sans-serif;background:radial-gradient(900px 420px at 85% -80px,rgba(185,138,68,.20),transparent 60%),linear-gradient(180deg,var(--cream-2),var(--cream));min-height:100vh}
-button,input,select,textarea{font:inherit}
-h1,h2,.brand{font-family:Georgia,'Noto Serif Gujarati','Times New Roman',serif}
+button,input,select,textarea{font:inherit}h1,h2,.brand{font-family:Georgia,'Noto Serif Gujarati','Times New Roman',serif}
 .topbar{position:sticky;top:0;z-index:10;background:rgba(251,246,234,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topbar-inner{max-width:900px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar-inner{max-width:1080px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand-wrap{display:flex;align-items:center;gap:12px;min-width:0}.mark{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#f7ead2;display:grid;place-items:center;font-size:1.2rem;border:2px solid var(--gold);flex:0 0 auto}
 .brand{font-weight:700;line-height:1.25;color:var(--sepia-dark);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand small{display:block;color:var(--muted);font-weight:550;font-size:.84rem}
-.page-head{max-width:900px;margin:auto;padding:34px 18px 2px;text-align:center}
-.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem}
-.page-head h1{margin:7px 0 0;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15;color:var(--sepia-dark)}
-.rule{width:72px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--sepia));margin:15px auto 0}
-.page-head p{margin:12px auto 0;color:var(--muted)}
-.boot{max-width:420px;margin:48px auto 72px;padding:0 18px;text-align:center;color:var(--muted)}
-.spinner{width:42px;height:42px;margin:0 auto 14px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--sepia);animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.wrap{max-width:900px;margin:24px auto 52px;padding:0 16px}
-.login-wrap{max-width:460px;margin:28px auto 64px;padding:0 16px}
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px}
-.panel h2{margin:0;font-size:1.38rem;color:var(--sepia-dark)}.sub{margin:5px 0 20px;color:var(--muted)}
-.login-mark{width:58px;height:58px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#f7ead2;border:2px solid var(--gold);display:grid;place-items:center;font-size:1.55rem}
-.login-card{text-align:center}.login-card form{text-align:left}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field.full{grid-column:1/-1}
-label{font-weight:680;color:var(--sepia-dark)}label small{color:var(--muted);font-weight:520}.req{color:var(--danger)}
-input[type=text],input[type=email],input[type=tel],input[type=number],input[type=date],input[type=password],select,textarea{width:100%;min-height:48px;border:1.5px solid #d8c6a4;border-radius:11px;background:#fffdf8;color:var(--ink);padding:11px 13px;outline:none;transition:border-color .15s,box-shadow .15s}
-textarea{min-height:76px;resize:vertical}input[readonly]{background:var(--cream-2);color:var(--sepia-dark);font-weight:750}
-input:focus,select:focus,textarea:focus{border-color:var(--sepia);box-shadow:0 0 0 4px rgba(107,79,53,.14)}
-.invalid{border-color:var(--danger)!important;box-shadow:0 0 0 4px rgba(163,59,46,.10)}
-.hint{font-size:.86rem;color:var(--muted)}.section-title{grid-column:1/-1;border-top:1px solid var(--line-soft);padding-top:15px;color:var(--sepia);font-weight:800}
-.phone-row{display:grid;grid-template-columns:minmax(128px,42%) 1fr;gap:9px}
-.photo-row{display:grid;grid-template-columns:92px 1fr;gap:15px;align-items:center}
-.photo-box{width:92px;height:112px;border:2px dashed #c9b088;border-radius:12px;background:var(--cream-2);color:var(--muted);display:grid;place-items:center;text-align:center;overflow:hidden;font-size:.84rem;padding:6px}
-.photo-box img{width:100%;height:100%;object-fit:cover;display:block}input[type=file]{width:100%;min-height:44px}.file-status{font-size:.9rem;color:var(--sepia);word-break:break-word}
-.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:750;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:filter .15s}
-.btn:hover{filter:brightness(1.05)}.btn:disabled{opacity:.45;cursor:not-allowed}
-.btn-primary{background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#fbf3df;box-shadow:0 10px 22px rgba(62,47,35,.22)}
-.btn-outline{background:transparent;border:1.5px solid var(--line);color:var(--sepia-dark);padding:7px 13px;min-height:40px}
-.save-btn{width:100%;margin-top:20px;padding:15px 18px;font-size:1.04rem;min-height:54px}
-.notice{display:none;border-radius:12px;padding:13px 15px;margin:16px 0;white-space:pre-line;text-align:left}.notice.show{display:block}
-.notice.error{background:#f8e7e2;color:#7a2a20;border:1px solid #e3b3a8}.notice.success{background:#e9efdd;color:#43551f;border:1px solid #c3d2a4}.notice.info{background:#f7ecd2;color:#6b4f1d;border:1px solid #e0c88f}
-footer{text-align:center;color:var(--muted);padding:0 18px 34px}:focus-visible{outline:3px solid rgba(185,138,68,.65);outline-offset:2px}
-@media(max-width:760px){.panel{padding:21px}.grid{gap:13px}}
-@media(max-width:600px){.page-head{padding-top:26px}.wrap{padding:0 12px}.panel{padding:18px;border-radius:16px}.grid{grid-template-columns:1fr}.phone-row{grid-template-columns:132px 1fr}.photo-row{grid-template-columns:82px 1fr}.photo-box{width:82px;height:100px}.brand{font-size:.98rem}.topbar-inner{padding:11px 13px}}
-@media(max-width:380px){.phone-row{grid-template-columns:118px 1fr}.photo-row{grid-template-columns:74px 1fr}.photo-box{width:74px;height:92px}}
+.page-head{max-width:1080px;margin:auto;padding:34px 18px 2px;text-align:center}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem}
+.page-head h1{margin:7px 0 0;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15;color:var(--sepia-dark)}.rule{width:72px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--sepia));margin:15px auto 0}.page-head p{margin:12px auto 0;color:var(--muted)}
+.boot{max-width:420px;margin:48px auto 72px;padding:0 18px;text-align:center;color:var(--muted)}.spinner{width:42px;height:42px;margin:0 auto 14px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--sepia);animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{max-width:1080px;margin:24px auto 52px;padding:0 16px}.login-wrap{max-width:460px;margin:28px auto 64px;padding:0 16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px}.panel h2{margin:0;font-size:1.38rem;color:var(--sepia-dark)}.sub{margin:5px 0 20px;color:var(--muted)}
+.login-mark{width:58px;height:58px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#f7ead2;border:2px solid var(--gold);display:grid;place-items:center;font-size:1.55rem}.login-card{text-align:center}.login-card form{text-align:left}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#efe3cb;border:1px solid var(--line);border-radius:15px;padding:6px;margin-bottom:18px}.tab{border:0;border-radius:11px;background:transparent;color:var(--sepia-dark);padding:12px;font-weight:800;cursor:pointer;min-height:50px}.tab.active{background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#fbf3df;box-shadow:0 8px 18px rgba(62,47,35,.20)}.tab span{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;margin-left:5px;border-radius:999px;background:rgba(185,138,68,.22)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field.full{grid-column:1/-1}label{font-weight:680;color:var(--sepia-dark)}label small{color:var(--muted);font-weight:520}.req{color:var(--danger)}
+input[type=text],input[type=email],input[type=tel],input[type=number],input[type=date],input[type=password],input[type=search],select,textarea{width:100%;min-height:48px;border:1.5px solid #d8c6a4;border-radius:11px;background:#fffdf8;color:var(--ink);padding:11px 13px;outline:none;transition:border-color .15s,box-shadow .15s}
+textarea{min-height:76px;resize:vertical}input[readonly]{background:var(--cream-2);color:var(--sepia-dark);font-weight:750}input:focus,select:focus,textarea:focus{border-color:var(--sepia);box-shadow:0 0 0 4px rgba(107,79,53,.14)}
+.invalid{border-color:var(--danger)!important;box-shadow:0 0 0 4px rgba(163,59,46,.10)}.hint{font-size:.86rem;color:var(--muted)}.section-title{grid-column:1/-1;border-top:1px solid var(--line-soft);padding-top:15px;color:var(--sepia);font-weight:800}
+.phone-row{display:grid;grid-template-columns:minmax(128px,42%) 1fr;gap:9px}.photo-row{display:grid;grid-template-columns:92px 1fr;gap:15px;align-items:center}.photo-box{width:92px;height:112px;border:2px dashed #c9b088;border-radius:12px;background:var(--cream-2);color:var(--muted);display:grid;place-items:center;text-align:center;overflow:hidden;font-size:.84rem;padding:6px}.photo-box img{width:100%;height:100%;object-fit:cover;display:block}input[type=file]{width:100%;min-height:44px}.file-status{font-size:.9rem;color:var(--sepia);word-break:break-word}
+.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:750;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:filter .15s}.btn:hover{filter:brightness(1.05)}.btn:disabled{opacity:.45;cursor:not-allowed}.btn-primary{background:linear-gradient(145deg,var(--sepia),var(--sepia-dark));color:#fbf3df;box-shadow:0 10px 22px rgba(62,47,35,.22)}.btn-outline{background:transparent;border:1.5px solid var(--line);color:var(--sepia-dark);padding:7px 13px;min-height:40px}.btn-soft{background:#efe3cb;color:var(--sepia-dark);padding:8px 13px;min-height:42px}.save-btn{width:100%;margin-top:20px;padding:15px 18px;font-size:1.04rem;min-height:54px}.cancel-btn{width:100%;margin-top:10px;min-height:48px}
+.notice{display:none;border-radius:12px;padding:13px 15px;margin:16px 0;white-space:pre-line;text-align:left}.notice.show{display:block}.notice.error{background:#f8e7e2;color:#7a2a20;border:1px solid #e3b3a8}.notice.success{background:#e9efdd;color:#43551f;border:1px solid #c3d2a4}.notice.info{background:#f7ecd2;color:#6b4f1d;border:1px solid #e0c88f}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{background:var(--cream-2);border:1px solid var(--line-soft);border-radius:14px;padding:14px;text-align:center}.stat b{display:block;font-size:1.55rem;color:var(--sepia-dark);line-height:1.1}.stat span{color:var(--muted);font-size:.9rem}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:11px;margin-bottom:14px}.list-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.entries{display:grid;gap:13px}.entry{display:grid;grid-template-columns:76px 1fr auto;gap:15px;align-items:center;background:#fffdf7;border:1px solid var(--line-soft);border-radius:16px;padding:14px}.entry-photo{width:76px;height:92px;border-radius:11px;object-fit:cover;background:var(--cream-2);border:1px solid var(--line-soft)}.entry h3{margin:0 0 3px;color:var(--sepia-dark);font-size:1.08rem;word-break:break-word}.entry-meta{color:var(--muted);font-size:.93rem;display:grid;gap:1px;word-break:break-word}.entry-actions{display:flex;flex-direction:column;gap:8px;min-width:132px}.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-weight:800;font-size:.82rem;margin-left:6px;vertical-align:middle}.badge.paid{background:#e3ecd2;color:#43551f}.badge.unpaid{background:#f6dfd8;color:#8a3527}.empty{text-align:center;color:var(--muted);border:1.5px dashed #c9b088;border-radius:16px;padding:34px 18px;background:var(--cream-2)}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(62,47,35,.58);display:grid;place-items:center;padding:16px}.modal-card{width:min(760px,100%);max-height:92vh;overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:24px}.detail-head{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start;margin-bottom:18px}.detail-photo{width:110px;height:134px;object-fit:cover;border-radius:13px;border:1px solid var(--line)}.detail-head h2{margin:0;color:var(--sepia-dark);word-break:break-word}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.detail-item{background:var(--cream-2);border:1px solid var(--line-soft);border-radius:12px;padding:11px 13px;word-break:break-word}.detail-item.full{grid-column:1/-1}.detail-item b{display:block;color:var(--sepia);font-size:.86rem;margin-bottom:2px}.passport-preview{max-width:100%;max-height:420px;border-radius:12px;border:1px solid var(--line);margin-top:10px}.modal-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.modal-actions .btn{flex:1 1 150px}
+footer{text-align:center;color:var(--muted);padding:0 18px 34px}:focus-visible{outline:3px solid rgba(185,138,68,.65);outline-offset:2px}#printArea{display:none}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.filters .search-field{grid-column:1/-1}.entry{grid-template-columns:70px 1fr}.entry-actions{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.entry-actions .btn{flex:1 1 130px}}
+@media(max-width:760px){.panel{padding:21px}.grid{gap:13px}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.page-head{padding-top:26px}.wrap{padding:0 12px}.panel{padding:18px;border-radius:16px}.grid,.detail-grid{grid-template-columns:1fr}.phone-row{grid-template-columns:132px 1fr}.photo-row{grid-template-columns:82px 1fr}.photo-box{width:82px;height:100px}.brand{font-size:.98rem}.topbar-inner{padding:11px 13px}.filters{grid-template-columns:1fr}.entry{grid-template-columns:62px 1fr;gap:12px;padding:12px}.entry-photo{width:62px;height:76px}.detail-head{grid-template-columns:84px 1fr;gap:13px}.detail-photo{width:84px;height:102px}.modal{padding:10px}.modal-card{padding:18px}}
+@media(max-width:380px){.phone-row{grid-template-columns:118px 1fr}.photo-row{grid-template-columns:74px 1fr}.photo-box{width:74px;height:92px}.tabs{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:11px 6px}}
+@media print{body>*{display:none!important}#printArea{display:block!important;color:#000;background:#fff;padding:20px}#printArea h1{font-size:20px}#printArea table{width:100%;border-collapse:collapse;font-size:12px}#printArea th,#printArea td{border:1px solid #999;padding:6px;text-align:left}}
 </style>
 </head>
 <body>
 <header class='topbar'><div class='topbar-inner'><div class='brand-wrap'><div class='mark'>🙏</div><div class='brand'>Shree Narnarayan Dev<small>South India Yatra — Aug 2027</small></div></div><button type='button' id='logoutBtn' class='btn btn-outline' hidden>Logout</button></div></header>
 <section class='page-head'><div class='eyebrow'>Registration</div><h1>યાત્રા રજિસ્ટ્રેશન</h1><div class='rule'></div><p>બધી વિગતો ફરજિયાત છે.</p></section>
-
 <div id='boot' class='boot'><div class='spinner'></div>લોડ થઈ રહ્યું છે…</div>
-
 <section id='loginWrap' class='login-wrap' hidden><div class='panel login-card'>
 <div class='login-mark'>🙏</div><h2>Login</h2><p class='sub'>તમારું email અને password નાખો.</p>
 <div id='loginNotice' class='notice' role='alert'></div>
@@ -65,15 +50,13 @@ footer{text-align:center;color:var(--muted);padding:0 18px 34px}:focus-visible{o
 <div class='field' style='margin-bottom:14px'><label>Email <span class='req'>*</span></label><input type='email' id='loginEmail' autocomplete='username' required placeholder='તમારું email'></div>
 <div class='field'><label>Password <span class='req'>*</span></label><input type='password' id='loginCode' autocomplete='current-password' required placeholder='તમારો password'></div>
 <button type='submit' id='loginBtn' class='btn btn-primary save-btn'>Login</button>
-</form>
-</div></section>
-
+</form></div></section>
 <main id='app' class='wrap' hidden>
-<section class='panel'>
-<h2>રજિસ્ટ્રેશન ફોર્મ</h2><p class='sub'>એક વ્યક્તિની વિગત ભરીને સેવ કરો. સેવ થયા પછી બીજી વ્યક્તિનું ફોર્મ આવશે.</p>
+<nav class='tabs' aria-label='Registration sections'><button type='button' id='tabForm' class='tab active'>નવી Entry</button><button type='button' id='tabList' class='tab'>ભરાયેલી Entries <span id='entryCountBadge'>0</span></button></nav>
+<section id='formPanel' class='panel'>
+<h2 id='formTitle'>રજિસ્ટ્રેશન ફોર્મ</h2><p class='sub' id='formSub'>એક વ્યક્તિની વિગત ભરીને સેવ કરો. સેવ થયા પછી બીજી વ્યક્તિનું ફોર્મ આવશે.</p>
 <div id='notice' class='notice' role='alert'></div>
-<form id='regForm' novalidate>
-<div class='grid'>
+<form id='regForm' novalidate><div class='grid'>
 <div class='field full'><label>Full Name <span class='req'>*</span> <small>(પૂરું નામ)</small></label><input type='text' id='fName' autocomplete='name' required placeholder='Passport મુજબ પૂરું નામ'></div>
 <div class='field'><label>WhatsApp No <span class='req'>*</span></label><div class='phone-row'><select id='fWhatsappCode' required aria-label='WhatsApp country code'>
 <option value='+254' selected>Kenya +254</option><option value='+255'>Tanzania +255</option><option value='+256'>Uganda +256</option><option value='+260'>Zambia +260</option><option value='+263'>Zimbabwe +263</option><option value='+27'>South Africa +27</option><option value='+258'>Mozambique +258</option><option value='+265'>Malawi +265</option><option value='+250'>Rwanda +250</option><option value='+257'>Burundi +257</option><option value='+251'>Ethiopia +251</option><option value='+233'>Ghana +233</option><option value='+234'>Nigeria +234</option><option value='+91'>India +91</option><option value='+44'>UK +44</option><option value='+1'>USA / Canada +1</option><option value='+61'>Australia +61</option><option value='+971'>UAE +971</option>
@@ -90,135 +73,110 @@ footer{text-align:center;color:var(--muted);padding:0 18px 34px}:focus-visible{o
 <div class='field'><label>1. Phone No <span class='req'>*</span></label><input type='tel' id='fEm1Phone' inputmode='tel' required placeholder='ફોન નંબર'></div>
 <div class='field'><label>2. Full Name <span class='req'>*</span></label><input type='text' id='fEm2Name' required placeholder='બીજા સંપર્કનું નામ'></div>
 <div class='field'><label>2. Phone No <span class='req'>*</span></label><input type='tel' id='fEm2Phone' inputmode='tel' required placeholder='ફોન નંબર'></div>
-<div class='field full'><label>પરપોર્ટ સાઇઝ ફોટો <span class='req'>*</span></label><div class='photo-row'><div class='photo-box' id='photoBox'><span>ફોટો<br>અહીં દેખાશે</span></div><div><input type='file' id='fPhoto' accept='image/*' required><div class='hint'>JPG અથવા PNG ફોટો પસંદ કરો.</div></div></div></div>
+<div class='field full'><label>પરપોર્ટ સાઇઝ ફોટો <span class='req'>*</span></label><div class='photo-row'><div class='photo-box' id='photoBox'><span>ફોટો<br>અહીં દેખાશે</span></div><div><input type='file' id='fPhoto' accept='image/*' required><div class='hint' id='photoHint'>JPG અથવા PNG ફોટો પસંદ કરો.</div></div></div></div>
 <div class='field full'><label>Passport Copy <span class='req'>*</span></label><input type='file' id='fPassport' accept='image/*,.pdf' required><div class='file-status' id='passportStatus'>હજુ passport copy પસંદ કરી નથી.</div><div class='hint'>Passportનો સ્પષ્ટ ફોટો પસંદ કરો. PDF હોય તો 600 KBથી નાની હોવી જોઈએ.</div></div>
 </div>
 <button type='submit' id='submitBtn' class='btn btn-primary save-btn'>સેવ કરો</button>
-</form>
+<button type='button' id='cancelEditBtn' class='btn btn-outline cancel-btn' hidden>Edit બંધ કરી યાદી પર જાઓ</button>
+</form></section>
+<section id='listPanel' class='panel' hidden>
+<h2>ભરાયેલી Entries</h2><p class='sub'>Search, filter, view અને edit અહીંથી કરી શકાશે.</p>
+<div class='stats'><div class='stat'><b id='statTotal'>0</b><span>કુલ Entries</span></div><div class='stat'><b id='statPaid'>0</b><span>Paid</span></div><div class='stat'><b id='statUnpaid'>0</b><span>Unpaid</span></div><div class='stat'><b id='statShowing'>0</b><span>હાલ દેખાય છે</span></div></div>
+<div class='filters'>
+<div class='field search-field'><label>Search</label><input type='search' id='filterSearch' placeholder='નામ, ગામ, દેશ અથવા WhatsApp'></div>
+<div class='field'><label>Payment</label><select id='filterPayment'><option value=''>બધા</option><option value='Paid'>Paid</option><option value='Unpaid'>Unpaid</option></select></div>
+<div class='field'><label>Country</label><select id='filterCountry'><option value=''>બધા દેશ</option></select></div>
+<div class='field'><label>India Gaam</label><select id='filterGaam'><option value=''>બધા ગામ</option></select></div>
+<div class='field'><label>Sort</label><select id='filterSort'><option value='newest'>નવી પહેલા</option><option value='oldest'>જૂની પહેલા</option><option value='name'>નામ A–Z</option><option value='ageAsc'>ઉંમર નાની પહેલા</option><option value='ageDesc'>ઉંમર મોટી પહેલા</option></select></div>
+</div>
+<div class='list-actions'><button type='button' id='csvBtn' class='btn btn-soft'>CSV Download</button><button type='button' id='printBtn' class='btn btn-soft'>યાદી Print</button><button type='button' id='clearFiltersBtn' class='btn btn-outline'>Filter સાફ કરો</button></div>
+<div id='listNotice' class='notice' role='alert'></div>
+<div id='entriesList' class='entries'><div class='empty'>Entries લોડ થઈ રહી છે…</div></div>
 </section>
 </main>
+<div id='detailModal' class='modal' hidden><div class='modal-card' role='dialog' aria-modal='true' aria-label='Entry details'><div id='detailContent'></div><div class='modal-actions'><button type='button' id='detailEditBtn' class='btn btn-primary'>Edit કરો</button><a id='detailWhatsappBtn' class='btn btn-soft' href='#' target='_blank' rel='noopener'>WhatsApp</a><button type='button' id='detailCloseBtn' class='btn btn-outline'>બંધ કરો</button></div></div></div>
+<div id='printArea'></div>
 <footer>Shree Narnarayan Dev South India Yatra — Aug 2027</footer>
 <datalist id='countryList'><option value='Kenya'></option><option value='Tanzania'></option><option value='Uganda'></option><option value='Zambia'></option><option value='Zimbabwe'></option><option value='South Africa'></option><option value='Mozambique'></option><option value='Malawi'></option><option value='India'></option><option value='United Kingdom'></option><option value='USA'></option><option value='Canada'></option><option value='Australia'></option></datalist>
-
 <script src='firebase-config.js'></script>
 <script type='module'>
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js';
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged, setPersistence, browserLocalPersistence } from 'https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js';
-import { getFirestore, collection, doc, setDoc, serverTimestamp } from 'https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js';
-
+import { getFirestore, collection, doc, setDoc, updateDoc, onSnapshot, serverTimestamp } from 'https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js';
 const firebaseConfig=window.FIREBASE_CONFIG||{};
 const firebaseReady=Boolean(firebaseConfig.apiKey&&firebaseConfig.projectId&&!String(firebaseConfig.apiKey).includes('YOUR_')&&!String(firebaseConfig.projectId).includes('YOUR_'));
-let auth=null,db=null,currentUser=null,photoData='',passport=null;
+let auth=null,db=null,currentUser=null,photoData='',passport=null,entries=[],filteredEntries=[],editingId=null,detailId=null,unsubscribeEntries=null,filterSignature='';
 if(firebaseReady){const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);setPersistence(auth,browserLocalPersistence).catch(()=>{});}
-
-const $=id=>document.getElementById(id);
-const noticeEl=$('notice');
+const $=id=>document.getElementById(id),noticeEl=$('notice');
 function digits(s){return String(s||'').replace(/[^0-9]/g,'');}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
 function showNotice(type,msg,el){el=el||noticeEl;el.className='notice show '+type;el.textContent=msg;el.scrollIntoView({behavior:'smooth',block:'center'});}
+function setNotice(type,msg,el){el.className='notice show '+type;el.textContent=msg;}
 function hideNotice(){noticeEl.className='notice';noticeEl.textContent='';}
 function ageFromDob(dob){const d=new Date(dob+'T00:00:00'),t=new Date();let a=t.getFullYear()-d.getFullYear();const m=t.getMonth()-d.getMonth();if(m<0||(m===0&&t.getDate()<d.getDate()))a--;return a;}
 function updateAge(){const dob=$('fDob').value;const age=dob?ageFromDob(dob):NaN;$('fAge').value=Number.isFinite(age)&&age>=0?age:'';}
 function validPhone(s){const d=digits(s).length;return d>=7&&d<=15;}
 function whatsappNumber(){const local=digits($('fWhatsapp').value).replace(/^0+/,'');return $('fWhatsappCode').value+local;}
 function collect(){const v=id=>$(id).value.trim();return{name:v('fName'),whatsapp:whatsappNumber(),whatsappCountryCode:v('fWhatsappCode'),gaam:v('fGaam'),address:v('fAddress'),country:v('fCountry'),dob:v('fDob'),age:v('fAge'),weight:v('fWeight'),payment:v('fPayment'),emergency1Name:v('fEm1Name'),emergency1Phone:v('fEm1Phone'),emergency2Name:v('fEm2Name'),emergency2Phone:v('fEm2Phone'),photo:photoData,passportName:passport?passport.name:'',passportType:passport?passport.type:'',passportCopy:passport?passport.data:''};}
-function validate(){hideNotice();const errors=[];let firstBad=null;
-  const check=(id,ok,msg)=>{const input=$(id);input.classList.toggle('invalid',!ok);if(!ok){errors.push(msg);if(!firstBad)firstBad=input;}};
-  const v=id=>$(id).value.trim();
-  check('fName',v('fName').length>=2,'Full Name લખો.');
-  const local=digits(v('fWhatsapp')).replace(/^0+/,'');
-  check('fWhatsappCode',!!v('fWhatsappCode'),'WhatsApp country code પસંદ કરો.');
-  check('fWhatsapp',local.length>=7&&local.length<=12,'સાચો WhatsApp નંબર લખો.');
-  check('fGaam',v('fGaam').length>=2,'India Gaam લખો.');
-  check('fAddress',v('fAddress').length>=5,'Current Residential Address લખો.');
-  check('fCountry',v('fCountry').length>=2,'Country લખો.');
-  check('fPayment',v('fPayment')==='Paid'||v('fPayment')==='Unpaid','Paid / Unpaid પસંદ કરો.');
-  const dob=v('fDob');check('fDob',!!dob&&new Date(dob+'T00:00:00')<=new Date(),'સાચી Date of Birth પસંદ કરો.');
-  const age=Number(v('fAge'));check('fAge',age>=1&&age<=120,'Date of Birth પરથી Age આવી નથી.');
-  const w=Number(v('fWeight'));check('fWeight',w>=5&&w<=300,'સાચું વજન લખો.');
-  check('fEm1Name',v('fEm1Name').length>=2,'Emergency Contact 1 નું નામ લખો.');
-  check('fEm1Phone',validPhone(v('fEm1Phone')),'Emergency Contact 1 નો સાચો ફોન નંબર લખો.');
-  check('fEm2Name',v('fEm2Name').length>=2,'Emergency Contact 2 નું નામ લખો.');
-  check('fEm2Phone',validPhone(v('fEm2Phone')),'Emergency Contact 2 નો સાચો ફોન નંબર લખો.');
-  if(!photoData)errors.push('પરપોર્ટ સાઇઝ ફોટો પસંદ કરો.');
-  if(!passport)errors.push('Passport Copy attach કરો.');
-  if(errors.length){showNotice('error','કૃપા કરીને આ વિગતો સુધારો:\n• '+errors.join('\n• '));if(firstBad)firstBad.focus();return false;}
-  return true;
-}
+function validate(){hideNotice();const errors=[];let firstBad=null;const check=(id,ok,msg)=>{const input=$(id);input.classList.toggle('invalid',!ok);if(!ok){errors.push(msg);if(!firstBad)firstBad=input;}};const v=id=>$(id).value.trim();
+check('fName',v('fName').length>=2,'Full Name લખો.');const local=digits(v('fWhatsapp')).replace(/^0+/,'');check('fWhatsappCode',!!v('fWhatsappCode'),'WhatsApp country code પસંદ કરો.');check('fWhatsapp',local.length>=7&&local.length<=12,'સાચો WhatsApp નંબર લખો.');check('fGaam',v('fGaam').length>=2,'India Gaam લખો.');check('fAddress',v('fAddress').length>=5,'Current Residential Address લખો.');check('fCountry',v('fCountry').length>=2,'Country લખો.');check('fPayment',v('fPayment')==='Paid'||v('fPayment')==='Unpaid','Paid / Unpaid પસંદ કરો.');const dob=v('fDob');check('fDob',!!dob&&new Date(dob+'T00:00:00')<=new Date(),'સાચી Date of Birth પસંદ કરો.');const age=Number(v('fAge'));check('fAge',age>=1&&age<=120,'Date of Birth પરથી Age આવી નથી.');const w=Number(v('fWeight'));check('fWeight',w>=5&&w<=300,'સાચું વજન લખો.');check('fEm1Name',v('fEm1Name').length>=2,'Emergency Contact 1 નું નામ લખો.');check('fEm1Phone',validPhone(v('fEm1Phone')),'Emergency Contact 1 નો સાચો ફોન નંબર લખો.');check('fEm2Name',v('fEm2Name').length>=2,'Emergency Contact 2 નું નામ લખો.');check('fEm2Phone',validPhone(v('fEm2Phone')),'Emergency Contact 2 નો સાચો ફોન નંબર લખો.');
+if(!photoData)errors.push('પરપોર્ટ સાઇઝ ફોટો પસંદ કરો.');if(!passport)errors.push('Passport Copy attach કરો.');
+if(errors.length){showNotice('error','કૃપા કરીને આ વિગતો સુધારો:\n• '+errors.join('\n• '));if(firstBad)firstBad.focus();return false;}return true;}
 async function compressImage(file,max,quality){const url=URL.createObjectURL(file);try{const img=await new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src=url;});const scale=Math.min(1,max/Math.max(img.width,img.height));const canvas=document.createElement('canvas');canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);return canvas.toDataURL('image/jpeg',quality);}finally{URL.revokeObjectURL(url);}}
 function compressPhoto(file){return compressImage(file,600,0.78);}
 async function compressPassport(file){const tries=[[1600,0.75],[1400,0.68],[1200,0.6],[1000,0.52]];let out='';for(const t of tries){out=await compressImage(file,t[0],t[1]);if(out.length<=650000)return out;}return out;}
 function readFile(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file);});}
-function resetFormForNextPerson(){
-  const code=$('fWhatsappCode').value;
-  $('regForm').reset();
-  $('fWhatsappCode').value=code;
-  $('fAge').value='';photoData='';passport=null;
-  $('photoBox').innerHTML='<span>ફોટો<br>અહીં દેખાશે</span>';
-  $('passportStatus').textContent='હજુ passport copy પસંદ કરી નથી.';
-  document.querySelectorAll('.invalid').forEach(el=>el.classList.remove('invalid'));
-}
-function showApp(user){currentUser=user;$('boot').hidden=true;$('loginWrap').hidden=true;$('app').hidden=false;$('logoutBtn').hidden=false;}
-function showLogin(){currentUser=null;$('boot').hidden=true;$('app').hidden=true;$('logoutBtn').hidden=true;$('loginWrap').hidden=false;}
-
-$('loginForm').addEventListener('submit',async e=>{
-  e.preventDefault();
-  const loginNotice=$('loginNotice');
-  if(!firebaseReady){showNotice('error','Firebase config હજુ મૂક્યું નથી.',loginNotice);return;}
-  const btn=$('loginBtn');btn.disabled=true;btn.textContent='Login થઈ રહ્યું છે…';
-  try{await setPersistence(auth,browserLocalPersistence);await signInWithEmailAndPassword(auth,$('loginEmail').value.trim(),$('loginCode').value);}
-  catch(err){showNotice('error','Email અથવા password ખોટો છે.',loginNotice);}
-  finally{btn.disabled=false;btn.textContent='Login';}
-});
+function showView(view){const list=view==='list';$('formPanel').hidden=list;$('listPanel').hidden=!list;$('tabForm').classList.toggle('active',!list);$('tabList').classList.toggle('active',list);if(list)renderList();}
+function resetFormForNextPerson(){const code=$('fWhatsappCode').value;$('regForm').reset();$('fWhatsappCode').value=code;$('fAge').value='';photoData='';passport=null;editingId=null;$('photoBox').innerHTML='<span>ફોટો<br>અહીં દેખાશે</span>';$('photoHint').textContent='JPG અથવા PNG ફોટો પસંદ કરો.';$('passportStatus').textContent='હજુ passport copy પસંદ કરી નથી.';$('formTitle').textContent='રજિસ્ટ્રેશન ફોર્મ';$('formSub').textContent='એક વ્યક્તિની વિગત ભરીને સેવ કરો. સેવ થયા પછી બીજી વ્યક્તિનું ફોર્મ આવશે.';$('submitBtn').textContent='સેવ કરો';$('cancelEditBtn').hidden=true;document.querySelectorAll('.invalid').forEach(el=>el.classList.remove('invalid'));}
+function entryTime(e){const t=e.createdAt;if(t&&typeof t.toMillis==='function')return t.toMillis();if(t&&t.seconds)return t.seconds*1000;return 0;}
+function fmtDate(e){const ms=entryTime(e);return ms?new Date(ms).toLocaleDateString('en-GB'):'—';}
+function uniqueValues(key){return [...new Set(entries.map(e=>String(e[key]||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b));}
+function populateFilterOptions(){const countries=uniqueValues('country'),gaams=uniqueValues('gaam'),sig=countries.join('|')+'#'+gaams.join('|');if(sig===filterSignature)return;filterSignature=sig;const fill=(id,values,label)=>{const el=$(id),current=el.value;el.innerHTML='<option value="">'+label+'</option>'+values.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');el.value=values.includes(current)?current:'';};fill('filterCountry',countries,'બધા દેશ');fill('filterGaam',gaams,'બધા ગામ');}
+function applyFilters(){const q=$('filterSearch').value.trim().toLowerCase(),payment=$('filterPayment').value,country=$('filterCountry').value,gaam=$('filterGaam').value,sort=$('filterSort').value;
+filteredEntries=entries.filter(e=>{const hay=[e.name,e.gaam,e.country,e.whatsapp,e.address,e.emergency1Name,e.emergency2Name].join(' ').toLowerCase();return(!q||hay.includes(q))&&(!payment||e.payment===payment)&&(!country||e.country===country)&&(!gaam||e.gaam===gaam);});
+filteredEntries.sort((a,b)=>{if(sort==='oldest')return entryTime(a)-entryTime(b);if(sort==='name')return String(a.name||'').localeCompare(String(b.name||''));if(sort==='ageAsc')return Number(a.age||0)-Number(b.age||0);if(sort==='ageDesc')return Number(b.age||0)-Number(a.age||0);return entryTime(b)-entryTime(a);});return filteredEntries;}
+function renderList(){populateFilterOptions();const list=applyFilters();$('entryCountBadge').textContent=entries.length;$('statTotal').textContent=entries.length;$('statPaid').textContent=entries.filter(e=>e.payment==='Paid').length;$('statUnpaid').textContent=entries.filter(e=>e.payment==='Unpaid').length;$('statShowing').textContent=list.length;
+if(!entries.length){$('entriesList').innerHTML='<div class="empty">હજુ કોઈ entry સેવ થઈ નથી.</div>';return;}
+if(!list.length){$('entriesList').innerHTML='<div class="empty">આ filterમાં કોઈ entry મળી નથી. Filter બદલીને ફરી જુઓ.</div>';return;}
+$('entriesList').innerHTML=list.map(e=>'<article class="entry">'+(e.photoData?'<img class="entry-photo" alt="ફોટો" src="'+esc(e.photoData)+'">':'<div class="entry-photo"></div>')+'<div><h3>'+esc(e.name||'—')+'<span class="badge '+(e.payment==='Paid'?'paid':'unpaid')+'">'+esc(e.payment||'—')+'</span></h3><div class="entry-meta"><span>'+esc(e.gaam||'—')+' • '+esc(e.country||'—')+'</span><span>WhatsApp: '+esc(e.whatsapp||'—')+'</span><span>Age: '+esc(e.age||'—')+' • વજન: '+esc(e.weight||'—')+' કિલો • '+fmtDate(e)+'</span></div></div><div class="entry-actions"><button type="button" class="btn btn-soft" data-action="view" data-id="'+esc(e.id)+'">વિગત જુઓ</button><button type="button" class="btn btn-outline" data-action="edit" data-id="'+esc(e.id)+'">Edit</button><button type="button" class="btn btn-outline" data-action="payment" data-id="'+esc(e.id)+'">'+(e.payment==='Paid'?'Unpaid કરો':'Paid કરો')+'</button></div></article>').join('');}
+function subscribeEntries(){if(unsubscribeEntries||!db)return;unsubscribeEntries=onSnapshot(collection(db,'registrations'),snap=>{entries=snap.docs.map(d=>Object.assign({id:d.id},d.data()));$('listNotice').className='notice';$('listNotice').textContent='';renderList();},()=>{setNotice('error','Entries વાંચી શકાઈ નહીં. Authorized user અને Firestore rules ચેક કરો.',$('listNotice'));$('entriesList').innerHTML='<div class="empty">Entries લોડ થઈ શકી નથી.</div>';});}
+function detailItem(label,value,full){return '<div class="detail-item'+(full?' full':'')+'"><b>'+esc(label)+'</b>'+esc(value==null||value===''?'—':value)+'</div>';}
+function openDetail(id){const e=entries.find(x=>x.id===id);if(!e)return;detailId=id;const passportLink=e.passportData?'<div class="detail-item full"><b>Passport Copy</b><a href="'+esc(e.passportData)+'" download="'+esc(e.passportName||'passport-copy')+'">Passport Copy Download કરો</a>'+(String(e.passportData).startsWith('data:image')?'<br><img class="passport-preview" alt="Passport Copy" src="'+esc(e.passportData)+'">':'')+'</div>':detailItem('Passport Copy','—',true);
+$('detailContent').innerHTML='<div class="detail-head">'+(e.photoData?'<img class="detail-photo" alt="ફોટો" src="'+esc(e.photoData)+'">':'<div class="detail-photo"></div>')+'<div><h2>'+esc(e.name||'—')+'</h2><p class="sub" style="margin-bottom:0">'+esc(e.gaam||'—')+' • '+esc(e.country||'—')+'<span class="badge '+(e.payment==='Paid'?'paid':'unpaid')+'">'+esc(e.payment||'—')+'</span></p></div></div><div class="detail-grid">'+detailItem('WhatsApp No',e.whatsapp)+detailItem('Payment',e.payment)+detailItem('Current Residential Address',e.address,true)+detailItem('Date of Birth',e.dob)+detailItem('Age',e.age)+detailItem('વજન (કિલો)',e.weight)+detailItem('Entry તારીખ',fmtDate(e))+detailItem('Emergency Contact 1',(e.emergency1Name||'—')+' — '+(e.emergency1Phone||'—'))+detailItem('Emergency Contact 2',(e.emergency2Name||'—')+' — '+(e.emergency2Phone||'—'))+passportLink+'</div>';
+$('detailWhatsappBtn').href='https://wa.me/'+digits(e.whatsapp);$('detailModal').hidden=false;}
+function closeDetail(){$('detailModal').hidden=true;detailId=null;}
+function startEdit(id){const e=entries.find(x=>x.id===id);if(!e)return;closeDetail();resetFormForNextPerson();editingId=id;const set=(field,value)=>{$(field).value=value==null?'':value;};set('fName',e.name);let code=e.whatsappCountryCode||'+254';if(![...$('fWhatsappCode').options].some(o=>o.value===code)){const opt=document.createElement('option');opt.value=code;opt.textContent=code;$('fWhatsappCode').appendChild(opt);}$('fWhatsappCode').value=code;let local=String(e.whatsapp||'');if(local.startsWith(code))local=local.slice(code.length);set('fWhatsapp',digits(local));set('fGaam',e.gaam);set('fAddress',e.address);set('fCountry',e.country);set('fPayment',e.payment);set('fDob',e.dob);updateAge();set('fWeight',e.weight);set('fEm1Name',e.emergency1Name);set('fEm1Phone',e.emergency1Phone);set('fEm2Name',e.emergency2Name);set('fEm2Phone',e.emergency2Phone);
+photoData=e.photoData||'';if(photoData)$('photoBox').innerHTML='<img alt="પરપોર્ટ ફોટો" src="'+esc(photoData)+'">';$('photoHint').textContent='હાલનો ફોટો સેવ છે. બદલવો હોય તો નવો ફોટો પસંદ કરો.';
+passport=e.passportData?{name:e.passportName||'passport-copy',type:e.passportType||'',data:e.passportData}:null;$('passportStatus').textContent=passport?'✅ હાલની passport copy સેવ છે: '+passport.name+' (બદલવી હોય તો નવી પસંદ કરો)':'હજુ passport copy પસંદ કરી નથી.';
+$('formTitle').textContent='Entry Edit કરો';$('formSub').textContent='વિગતો બદલીને Update કરો. ફોટો અથવા passport copy બદલવી ન હોય તો ફરી પસંદ કરવાની જરૂર નથી.';$('submitBtn').textContent='Update કરો';$('cancelEditBtn').hidden=false;hideNotice();showView('form');window.scrollTo({top:0,behavior:'smooth'});$('fName').focus({preventScroll:true});}
+async function togglePayment(id){const e=entries.find(x=>x.id===id);if(!e||!currentUser)return;try{await updateDoc(doc(db,'registrations',id),{payment:e.payment==='Paid'?'Unpaid':'Paid',updatedAt:serverTimestamp(),updatedBy:currentUser.email||'',updatedByUid:currentUser.uid});}catch(err){setNotice('error','Payment બદલવામાં તકલીફ પડી. ઇન્ટરનેટ અને Firebase setup ચેક કરો.',$('listNotice'));}}
+function downloadCsv(){const list=applyFilters();if(!list.length){setNotice('info','Download કરવા માટે કોઈ entry નથી.',$('listNotice'));return;}const headers=['Full Name','WhatsApp No','India Gaam','Current Residential Address','Country','Date of Birth','Age','Weight (kg)','Payment','Emergency 1 Name','Emergency 1 Phone','Emergency 2 Name','Emergency 2 Phone','Entry Date'];const rows=list.map(e=>[e.name,e.whatsapp,e.gaam,e.address,e.country,e.dob,e.age,e.weight,e.payment,e.emergency1Name,e.emergency1Phone,e.emergency2Name,e.emergency2Phone,fmtDate(e)]);const csv='\ufeff'+[headers,...rows].map(row=>row.map(v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='south-india-yatra-entries.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function printList(){const list=applyFilters();if(!list.length){setNotice('info','Print કરવા માટે કોઈ entry નથી.',$('listNotice'));return;}$('printArea').innerHTML='<h1>Shree Narnarayan Dev South India Yatra — Aug 2027</h1><p>કુલ દેખાતી entries: '+list.length+'</p><table><thead><tr><th>#</th><th>Full Name</th><th>India Gaam</th><th>Country</th><th>WhatsApp</th><th>Age</th><th>વજન</th><th>Payment</th></tr></thead><tbody>'+list.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(e.name)+'</td><td>'+esc(e.gaam)+'</td><td>'+esc(e.country)+'</td><td>'+esc(e.whatsapp)+'</td><td>'+esc(e.age)+'</td><td>'+esc(e.weight)+'</td><td>'+esc(e.payment)+'</td></tr>').join('')+'</tbody></table>';window.print();}
+function showApp(user){currentUser=user;$('boot').hidden=true;$('loginWrap').hidden=true;$('app').hidden=false;$('logoutBtn').hidden=false;subscribeEntries();}
+function showLogin(){currentUser=null;if(unsubscribeEntries){unsubscribeEntries();unsubscribeEntries=null;}entries=[];filteredEntries=[];closeDetail();$('boot').hidden=true;$('app').hidden=true;$('logoutBtn').hidden=true;$('loginWrap').hidden=false;}
+$('tabForm').addEventListener('click',()=>showView('form'));
+$('tabList').addEventListener('click',()=>showView('list'));
+['filterSearch','filterPayment','filterCountry','filterGaam','filterSort'].forEach(id=>{$(id).addEventListener('input',renderList);$(id).addEventListener('change',renderList);});
+$('clearFiltersBtn').addEventListener('click',()=>{$('filterSearch').value='';$('filterPayment').value='';$('filterCountry').value='';$('filterGaam').value='';$('filterSort').value='newest';renderList();});
+$('csvBtn').addEventListener('click',downloadCsv);
+$('printBtn').addEventListener('click',printList);
+$('entriesList').addEventListener('click',e=>{const btn=e.target.closest('button[data-action]');if(!btn)return;const id=btn.dataset.id;if(btn.dataset.action==='view')openDetail(id);if(btn.dataset.action==='edit')startEdit(id);if(btn.dataset.action==='payment')togglePayment(id);});
+$('detailCloseBtn').addEventListener('click',closeDetail);
+$('detailEditBtn').addEventListener('click',()=>{if(detailId)startEdit(detailId);});
+$('detailModal').addEventListener('click',e=>{if(e.target===$('detailModal'))closeDetail();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('detailModal').hidden)closeDetail();});
+$('cancelEditBtn').addEventListener('click',()=>{resetFormForNextPerson();hideNotice();showView('list');});
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();const loginNotice=$('loginNotice');if(!firebaseReady){showNotice('error','Firebase config હજુ મૂક્યું નથી.',loginNotice);return;}const btn=$('loginBtn');btn.disabled=true;btn.textContent='Login થઈ રહ્યું છે…';try{await setPersistence(auth,browserLocalPersistence);await signInWithEmailAndPassword(auth,$('loginEmail').value.trim(),$('loginCode').value);}catch(err){showNotice('error','Email અથવા password ખોટો છે.',loginNotice);}finally{btn.disabled=false;btn.textContent='Login';}});
 $('logoutBtn').addEventListener('click',async()=>{if(auth)await signOut(auth);$('loginCode').value='';});
 $('regForm').addEventListener('input',e=>{e.target.classList.remove('invalid');if(e.target.id==='fDob')updateAge();});
 $('fDob').addEventListener('change',updateAge);
-$('fPhoto').addEventListener('change',async e=>{
-  const file=e.target.files&&e.target.files[0];if(!file)return;
-  if(!file.type.startsWith('image/')){showNotice('error','ફક્ત ફોટો પસંદ કરો.');e.target.value='';return;}
-  try{photoData=await compressPhoto(file);$('photoBox').innerHTML='<img alt="પરપોર્ટ ફોટો" src="'+photoData+'">';hideNotice();}
-  catch(err){photoData='';showNotice('error','ફોટો વાંચી શકાયો નહીં. બીજો ફોટો અજમાવો.');}
-});
-$('fPassport').addEventListener('change',async e=>{
-  const file=e.target.files&&e.target.files[0];if(!file)return;
-  if(!(file.type.startsWith('image/')||file.type==='application/pdf')){showNotice('error','Passport copy માટે ફોટો અથવા PDF પસંદ કરો.');e.target.value='';return;}
-  if(file.type==='application/pdf'&&file.size>600*1024){showNotice('error','PDF 600 KBથી નાની હોવી જોઈએ. Passportનો ફોટો પસંદ કરશો તો તે આપોઆપ નાનો થઈ જશે.');e.target.value='';return;}
-  try{
-    let data,name=file.name,type=file.type;
-    if(file.type.startsWith('image/')){data=await compressPassport(file);name=file.name.replace(/\.[^.]+$/,'')+'.jpg';type='image/jpeg';}
-    else{data=await readFile(file);}
-    passport={name:name,type:type,data:data};
-    $('passportStatus').textContent='✅ '+name;
-    hideNotice();
-  }catch(err){passport=null;showNotice('error','Passport copy વાંચી શકાઈ નહીં. ફરી અજમાવો.');}
-});
-$('regForm').addEventListener('submit',async e=>{
-  e.preventDefault();updateAge();
-  if(!validate())return;
-  if(!firebaseReady||!currentUser){showNotice('error','પહેલા login કરો.');return;}
-  const p=collect(),btn=$('submitBtn');
-  btn.disabled=true;btn.textContent='સેવ થઈ રહ્યું છે…';
-  try{
-    if(p.photo.length+p.passportCopy.length>900000)throw new Error('photo-too-large');
-    const docRef=doc(collection(db,'registrations'));
-    await setDoc(docRef,{
-      name:p.name,whatsapp:p.whatsapp,whatsappCountryCode:p.whatsappCountryCode,gaam:p.gaam,address:p.address,country:p.country,
-      dob:p.dob,age:Number(p.age),weight:Number(p.weight),payment:p.payment,
-      emergency1Name:p.emergency1Name,emergency1Phone:p.emergency1Phone,
-      emergency2Name:p.emergency2Name,emergency2Phone:p.emergency2Phone,
-      photoData:p.photo,passportData:p.passportCopy,passportName:p.passportName,passportType:p.passportType,
-      addedBy:currentUser.email||'',addedByUid:currentUser.uid,createdAt:serverTimestamp(),updatedAt:serverTimestamp()
-    });
-    const savedName=p.name;
-    resetFormForNextPerson();
-    showNotice('success','✅ '+savedName+'ની entry સેવ થઈ ગઈ છે.\nહવે બીજી વ્યક્તિની વિગત ભરો.');
-    $('fName').focus({preventScroll:true});
-  }catch(err){
-    showNotice('error',err&&err.message==='photo-too-large'?'ફોટો અથવા passport copy મોટી છે. નાનો અને સ્પષ્ટ ફોટો પસંદ કરી ફરી અજમાવો.':'સેવ કરવામાં તકલીફ પડી. ઇન્ટરનેટ અને Firebase setup ચેક કરી ફરી અજમાવો.');
-  }finally{btn.disabled=false;btn.textContent='સેવ કરો';}
-});
-
-if(firebaseReady){onAuthStateChanged(auth,user=>{if(user)showApp(user);else showLogin();});}
-else{showLogin();showNotice('info','Firebase setup બાકી છે.',$('loginNotice'));}
+$('fPhoto').addEventListener('change',async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!file.type.startsWith('image/')){showNotice('error','ફક્ત ફોટો પસંદ કરો.');e.target.value='';return;}try{photoData=await compressPhoto(file);$('photoBox').innerHTML='<img alt="પરપોર્ટ ફોટો" src="'+photoData+'">';hideNotice();}catch(err){showNotice('error','ફોટો વાંચી શકાયો નહીં. બીજો ફોટો અજમાવો.');}});
+$('fPassport').addEventListener('change',async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!(file.type.startsWith('image/')||file.type==='application/pdf')){showNotice('error','Passport copy માટે ફોટો અથવા PDF પસંદ કરો.');e.target.value='';return;}if(file.type==='application/pdf'&&file.size>600*1024){showNotice('error','PDF 600 KBથી નાની હોવી જોઈએ. Passportનો ફોટો પસંદ કરશો તો તે આપોઆપ નાનો થઈ જશે.');e.target.value='';return;}try{let data,name=file.name,type=file.type;if(file.type.startsWith('image/')){data=await compressPassport(file);name=file.name.replace(/\.[^.]+$/,'')+'.jpg';type='image/jpeg';}else{data=await readFile(file);}passport={name:name,type:type,data:data};$('passportStatus').textContent='✅ '+name;hideNotice();}catch(err){showNotice('error','Passport copy વાંચી શકાઈ નહીં. ફરી અજમાવો.');}});
+$('regForm').addEventListener('submit',async e=>{e.preventDefault();updateAge();if(!validate())return;if(!firebaseReady||!currentUser){showNotice('error','પહેલા login કરો.');return;}const p=collect(),btn=$('submitBtn'),wasEditing=Boolean(editingId),editId=editingId;btn.disabled=true;btn.textContent=wasEditing?'Update થઈ રહ્યું છે…':'સેવ થઈ રહ્યું છે…';
+try{if(p.photo.length+p.passportCopy.length>900000)throw new Error('photo-too-large');const data={name:p.name,whatsapp:p.whatsapp,whatsappCountryCode:p.whatsappCountryCode,gaam:p.gaam,address:p.address,country:p.country,dob:p.dob,age:Number(p.age),weight:Number(p.weight),payment:p.payment,emergency1Name:p.emergency1Name,emergency1Phone:p.emergency1Phone,emergency2Name:p.emergency2Name,emergency2Phone:p.emergency2Phone,photoData:p.photo,passportData:p.passportCopy,passportName:p.passportName,passportType:p.passportType,updatedAt:serverTimestamp()};
+if(wasEditing){data.updatedBy=currentUser.email||'';data.updatedByUid=currentUser.uid;await updateDoc(doc(db,'registrations',editId),data);resetFormForNextPerson();showView('list');setNotice('success','✅ '+p.name+'ની entry update થઈ ગઈ છે.',$('listNotice'));}else{data.addedBy=currentUser.email||'';data.addedByUid=currentUser.uid;data.createdAt=serverTimestamp();await setDoc(doc(collection(db,'registrations')),data);resetFormForNextPerson();showNotice('success','✅ '+p.name+'ની entry સેવ થઈ ગઈ છે.\nહવે બીજી વ્યક્તિની વિગત ભરો.');$('fName').focus({preventScroll:true});}
+}catch(err){showNotice('error',err&&err.message==='photo-too-large'?'ફોટો અથવા passport copy મોટી છે. નાનો અને સ્પષ્ટ ફોટો પસંદ કરી ફરી અજમાવો.':'સેવ કરવામાં તકલીફ પડી. ઇન્ટરનેટ અને Firebase setup ચેક કરી ફરી અજમાવો.');}finally{btn.disabled=false;btn.textContent=editingId?'Update કરો':'સેવ કરો';}});
+if(firebaseReady){onAuthStateChanged(auth,user=>{if(user)showApp(user);else showLogin();});}else{showLogin();showNotice('info','Firebase setup બાકી છે.',$('loginNotice'));}
 </script>
 </body>
 </html>
