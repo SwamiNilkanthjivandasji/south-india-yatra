@@ -17,7 +17,8 @@ Firebase config browser સુધી પહોંચે છે, એ સામા
 - Login કર્યા પછી userની ID/email screen પર દેખાતી નથી
 - એક સમયે એક વ્યક્તિનું registration form
 - Entry save થયા પછી બીજી વ્યક્તિ માટે ખાલી form આપોઆપ આવે છે
-- WhatsApp number માટે country code select કરવાનો વિકલ્પ
+- WhatsApp અને બંને Emergency Phone માટે country code select કરવાનો વિકલ્પ (Kenya, Uganda, Tanzania, India, UK, Australia ઉપર)
+- Country માટે dropdownમાંથી પસંદગી
 - Date of Birth પરથી Age આપોઆપ આવે છે
 - દરેક વિગત ફરજિયાત છે
 - ભરાયેલી entriesની live યાદી
